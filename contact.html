@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Request a Quote | Bengal Power System, Dhaka</title>
+  <meta name="description" content="Contact Bengal Power System in Mohammadpur, Dhaka. Call +880 1716-019700, email bengalpower@gmail.com, or request a quote for generators, lifts, sub-stations and transformers.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Bengal Power System">
+  <meta property="og:description" content="Request a quote or reach our team in Mohammadpur, Dhaka.">
+  <meta property="og:image" content="og-image">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%23E2912B' stroke-width='4'/%3E%3Cpath d='M41 14 29 35h7l-5 15 15-22h-8l5-14z' fill='%23E2912B'/%3E%3C/svg%3E">
+  <script>
+    (function(){try{var t=localStorage.getItem("bps-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Contact</span>
+        <h1 class="reveal">Request a quote or talk to our team</h1>
+        <p class="lead reveal">Tell us about your site, load, and timeline. We typically respond within one business day — and we're on call around the clock for emergencies.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Form -->
+          <div class="card info-card reveal" style="position:relative;">
+            <div>
+              <h2 style="font-size:var(--fs-2xl)">Send us a request</h2>
+              <p class="text-muted" style="margin-top:var(--space-2)">Fields marked <span style="color:var(--accent-strong)">*</span> are required.</p>
+            </div>
+            <div data-contact-form-mount></div>
+            <div class="form-success" data-inline-success>
+              <div class="ok-ring"><span data-icon="check"></span></div>
+              <h3>Thanks — we'll be in touch shortly.</h3>
+              <p>Your request has been received. A Bengal Power System engineer will contact you soon.</p>
+            </div>
+          </div>
+
+          <!-- Details -->
+          <div class="contact-panel">
+            <div class="card info-card reveal">
+              <h3>Contact details</h3>
+              <ul style="display:grid; gap:var(--space-4);">
+                <li class="contact-line"><span data-icon="mapPin"></span><span>4/30 Solimullah Road (1st Floor),<br>Mohammadpur, Dhaka-1207, Bangladesh</span></li>
+                <li class="contact-line"><span data-icon="phone"></span><span><a class="tlink" href="tel:+8801716019700">+880 1716-019700</a><br><a class="tlink" href="tel:+8801912354364">+880 1912-354364</a></span></li>
+                <li class="contact-line"><span data-icon="mail"></span><a class="tlink" href="/cdn-cgi/l/email-protection#7d1f18131a1c110d120a180f3d1a101c1411531e1210"><span class="__cf_email__" data-cfemail="1e7c7b70797f726e71697b6c5e79737f7772307d7173">[email&#160;protected]</span></a></li>
+              </ul>
+            </div>
+
+            <div class="card info-card reveal" style="background:var(--surface-2);">
+              <h3>Prefer to talk it through?</h3>
+              <p class="text-muted">Call us directly and we'll help size the right solution — or dispatch an emergency technician if you're down now.</p>
+              <a class="btn btn--primary" href="tel:+8801716019700"><span data-icon="phone"></span> Call +880 1716-019700</a>
+            </div>
+
+            <div class="reveal" data-map-mount></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="components.js"></script>
+  <script src="main.js"></script>
+  <script src="page-data.js"></script>
+  <script src="i18n.js"></script>
+  <script>
+    (function () {
+      // Build the inline quote form from the shared markup, scoped "contact"
+      var services = ["Diesel Generator", "Lift", "Electrical Sub-Station", "Transformer", "Switchgear / Panels", "Servicing, Maintenance & Repair (AMC)", "Generator Rental", "Other"];
+      var opts = services.map(function (s) { return '<option value="' + s + '">' + s + '</option>'; }).join("");
+      var mount = document.querySelector("[data-contact-form-mount]");
+      if (mount) {
+        // reuse shared markup, then retarget the form for inline wiring
+        mount.innerHTML = window.bpsQuoteFormMarkup("contact", opts).replace("data-quote-form", "data-contact-form");
+        window.bpsIcon && mount.querySelectorAll("[data-icon]").forEach(function (el) {
+          el.outerHTML = window.bpsIcon(el.getAttribute("data-icon"), el.className);
+        });
+        window.bpsWireForm(mount.querySelector("[data-contact-form]"), function () {
+          var form = mount.querySelector("[data-contact-form]");
+          form.style.display = "none";
+          var ok = document.querySelector("[data-inline-success]");
+          if (ok) { ok.setAttribute("data-show", "true"); var h = ok.querySelector("h3"); if (h) { h.setAttribute("tabindex","-1"); h.focus(); } }
+        });
+      }
+      var map = document.querySelector("[data-map-mount]");
+      if (map && window.bpsMapEmbed) map.innerHTML = window.bpsMapEmbed("map-embed--contact");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Industrial, Commercial &amp; Residential Power | Bengal Power System</title>
+  <meta name="description" content="Selected power projects by Bengal Power System: standby generators, hospital backup, substations, genset overhauls, ATS upgrades, and electrical works across Bangladesh.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Bengal Power System">
+  <meta property="og:description" content="Industrial, commercial and residential power projects delivered across Bangladesh.">
+  <meta property="og:image" content="og-image">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%23E2912B' stroke-width='4'/%3E%3Cpath d='M41 14 29 35h7l-5 15 15-22h-8l5-14z' fill='%23E2912B'/%3E%3C/svg%3E">
+  <script>
+    (function(){try{var t=localStorage.getItem("bps-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header data-site-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Projects</span>
+        <h1 class="reveal">Power delivered, on site</h1>
+        <p class="lead reveal">A selection of installations and service work across industrial, commercial, and residential sectors. Filter by sector to see relevant work.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by sector" data-filter-bar>
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="industrial" aria-pressed="false">Industrial</button>
+          <button class="chip" type="button" data-filter="commercial" aria-pressed="false">Commercial</button>
+          <button class="chip" type="button" data-filter="residential" aria-pressed="false">Residential</button>
+        </div>
+        <p class="sr-only" role="status" aria-live="polite" data-filter-status>Showing all projects.</p>
+        <div class="grid grid-3" data-reveal-group data-project-grid></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-text">
+            <h2>Have a project in mind?</h2>
+            <p>From a single genset to a full substation, we scope, supply, and commission — then keep it running.</p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn--primary btn--lg" type="button" data-quote-open>Request a Quote</button>
+            <a class="btn btn--white btn--lg" href="tel:+8801716019700"><span data-icon="phone"></span> Call us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script src="components.js"></script>
+  <script src="main.js"></script>
+  <script src="page-data.js"></script>
+  <script src="i18n.js"></script>
+  <script>
+    (function () {
+      var html = window.BPS_PROJECTS.map(function (p) { return window.BPS.projectCard(p, true); }).join("");
+      var el = document.querySelector("[data-project-grid]");
+      if (el) el.innerHTML = html;
+    })();
+  </script>
+</body>
+</html>
